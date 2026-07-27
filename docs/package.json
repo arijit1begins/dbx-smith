@@ -54,6 +54,6 @@
     "serialize-javascript": "^7.0.5",
     "webpack": "5.106.2",
     "webpackbar": "^7.0.0",
-    "webpack-dev-server": "^5.2.4"
+    "webpack-dev-server": "^5.2.6"
   }
 }
